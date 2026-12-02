@@ -180,12 +180,7 @@ def plot_spectrogram(audio, sr):
 st.title("🎧 Deteksi Anomali Audio Motor Listrik")
 st.caption("Analisis WAV menggunakan STFT, spectral entropy, Random Forest, dan fuzzy inference.")
 
-with st.sidebar:
-    st.header("Pengaturan")
-    st.write(f"Sample rate pemrosesan: **{TARGET_SR} Hz**")
-    st.write(f"Panjang segmen: **{SEGMENT_SECONDS} detik**")
-    st.write("Model: Random Forest")
-    st.info("Latih model menggunakan rekaman WAV berlabel Normal dan Anomali terlebih dahulu.")
+
 
 tab_train, tab_predict, tab_about = st.tabs(["1. Pelatihan Model", "2. Deteksi Audio", "3. Informasi"])
 
